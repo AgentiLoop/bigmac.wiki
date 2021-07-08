@@ -3,14 +3,20 @@ Welcome to the bigmac2 wiki!
 This page is very helpful:
 https://support.apple.com/en-us/HT211983
 
+`i='Install macOS Big Sur.app'`
+
+`s='SharedSupport'`
+
+`d='http://pathto/InstallAssistant.pkg'`
+
 `cd '/Volumes/Untitled'`
 
 `mkdir -p private/tmp`
 
-`cp -R '/Install macOS Big Sur.app' private/tmp`
+`cp -R '/$i' private/tmp`
 
-`cd 'private/tmp/Install macOS Big Sur.app'`
+`cd 'private/tmp/$i'`
 
-`mkdir Contents/SharedSupport`
+`mkdir Contents/$s`
 
-`curl -L -o Contents/SharedSupport/SharedSupport.dmg http://pathto/InstallAssistant.pkg`
+`curl -L -o Contents/$s/SharedSupport.dmg $d`
