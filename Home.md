@@ -35,9 +35,9 @@ https://mrmacintosh.com/macos-big-sur-full-installer-database-download-directly-
 
 `mkdir -p private/tmp`
 
-`cp -R '/$i' private/tmp`
+`cp -R /$i private/tmp`
 
-`cd 'private/tmp/$i'`
+`cd private/tmp/$i`
 
 `mkdir Contents/$s`
 
