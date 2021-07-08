@@ -31,7 +31,7 @@ https://mrmacintosh.com/macos-big-sur-full-installer-database-download-directly-
 
 `d='http://swcdn.apple.com/content/downloads/12/32/071-14766-A_Q2H6ELXGVG/zx8saim8tei7fezrmvu4vuab80m0e8a5ll/InstallAssistant.pkg'`
 
-`cd '/Volumes/Untitled'`
+`cd '/Volumes/Untitled'` //This disk must exit
 
 `mkdir -p private/tmp`
 
