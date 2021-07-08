@@ -19,4 +19,4 @@ https://support.apple.com/en-us/HT211983
 
 `mkdir Contents/$s`
 
-`curl -L -o Contents/$s/SharedSupport.dmg $d`
+`curl -L -o Contents/$s/$s.dmg $d`
