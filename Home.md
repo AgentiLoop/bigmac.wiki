@@ -1,4 +1,4 @@
-Welcome to the bigmac2 wiki!
+These commands work from bigmac2's install disk
 
 Helpful pages:
 
