@@ -1,9 +1,11 @@
 Welcome to the bigmac2 wiki!
 
-This page is very helpful:
+Helpful pages:
+
+If you get a personalization error when reinstalling macOS on your Mac
 https://support.apple.com/en-us/HT211983
 
-Mr. Macintosh Full Installer Base Big Sur:
+Mr. Macintosh Full Installer Base Big Sur
 https://mrmacintosh.com/macos-big-sur-full-installer-database-download-directly-from-apple/
 
 11.2.3
