@@ -36,7 +36,7 @@ Downgrade commands for Big Sur from Base System / Recovery OS
 
 `ls -a` //get disk list
 
-`cd '/Volumes/macOS'` //This disk must exist and should be blank
+`cd 'nameOfBlankDisk'` //This disk must exist and should be blank can be anything `Untitled`, `macOS`
 
 `mkdir -p private/tmp`
 
