@@ -1,6 +1,4 @@
-## These commands should work from bigmac2's install disk
-
-### Helpful pages:
+### Helpful pages
 
 If you get a personalization error when reinstalling macOS on your Mac
 * https://support.apple.com/en-us/HT211983
@@ -8,6 +6,7 @@ If you get a personalization error when reinstalling macOS on your Mac
 Mr. Macintosh Full Installer Base Big Sur
 * https://mrmacintosh.com/macos-big-sur-full-installer-database-download-directly-from-apple/
 
+### Current macOS installer disks
 11.2.3
 
 `http://swcdn.apple.com/content/downloads/12/32/071-14766-A_Q2H6ELXGVG/zx8saim8tei7fezrmvu4vuab80m0e8a5ll/InstallAssistant.pkg`
@@ -24,7 +23,7 @@ Mr. Macintosh Full Installer Base Big Sur
 
 `http://swcdn.apple.com/content/downloads/55/59/071-00696-A_4T69TQR1VO/9psvjmwyjlucyg708cqjeaiylrvb0xph94/InstallAssistant.pkg`
 
-Downgrade commands for Big Sur from Base System / Recovery OS
+### Install commands for Big Sur from Base System / Recovery OS
 
 `i='Install macOS Big Sur.app'`
 
