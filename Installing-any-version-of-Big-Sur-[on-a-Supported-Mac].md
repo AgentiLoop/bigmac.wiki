@@ -33,7 +33,7 @@ Mr. Macintosh Full Installer Base Big Sur
 
 `cd /Volumes`
 
-`ls -a` //get disk list
+`ls -a`
 
 `cd 'nameOfBlankDisk'` //This disk must exist and should be blank can be anything `Untitled`, `macOS`
 
