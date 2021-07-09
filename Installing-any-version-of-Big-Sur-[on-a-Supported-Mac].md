@@ -48,3 +48,7 @@ Mr. Macintosh Full Installer Base Big Sur
 `curl -L -o Contents/$s/$s.dmg $d`
 
 `./Contents/MacOS/InstallAssistant_springboard`
+
+p.s.
+
+This functionality will be added to bigmac2 soon. It is here for testing.
