@@ -1,4 +1,4 @@
-### Helpful pages
+### Helpful Supported Mac Pages
 
 If you get a personalization error when reinstalling macOS on your Mac
 * https://support.apple.com/en-us/HT211983
