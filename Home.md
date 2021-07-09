@@ -32,7 +32,11 @@ Downgrade commands for Big Sur from Base System / Recovery OS
 
 `d='http://swcdn.apple.com/content/downloads/12/32/071-14766-A_Q2H6ELXGVG/zx8saim8tei7fezrmvu4vuab80m0e8a5ll/InstallAssistant.pkg'`
 
-`cd '/Volumes/Untitled'` //This disk must exist
+`cd /Volumes`
+
+`ls -a` //get disk list
+
+`cd '/Volumes/macOS'` //This disk must exist and should be blank
 
 `mkdir -p private/tmp`
 
