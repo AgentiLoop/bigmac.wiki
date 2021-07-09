@@ -24,6 +24,7 @@ https://mrmacintosh.com/macos-big-sur-full-installer-database-download-directly-
 
 `http://swcdn.apple.com/content/downloads/55/59/071-00696-A_4T69TQR1VO/9psvjmwyjlucyg708cqjeaiylrvb0xph94/InstallAssistant.pkg`
 
+Downgrade commands for Big Sur from Base System / Recovery OS
 
 `i='Install macOS Big Sur.app'`
 
