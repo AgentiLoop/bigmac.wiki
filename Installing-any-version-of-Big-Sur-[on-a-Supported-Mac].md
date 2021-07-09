@@ -6,7 +6,7 @@ If you get a personalization error when reinstalling macOS on your Mac M1
 Mr. Macintosh Full Installer Base Big Sur
 * https://mrmacintosh.com/macos-big-sur-full-installer-database-download-directly-from-apple/
 
-### Current macOS installer disks
+### Current macOS installer disks (these links do expire)
 11.2.3
 
 `http://swcdn.apple.com/content/downloads/12/32/071-14766-A_Q2H6ELXGVG/zx8saim8tei7fezrmvu4vuab80m0e8a5ll/InstallAssistant.pkg`
