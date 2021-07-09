@@ -1,4 +1,4 @@
-These commands work from bigmac2's install disk
+These commands should work from bigmac2's install disk
 
 Helpful pages:
 
