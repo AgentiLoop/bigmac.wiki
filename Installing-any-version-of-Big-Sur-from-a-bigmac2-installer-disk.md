@@ -27,9 +27,9 @@ Mr. Macintosh Full Installer Base Big Sur
 
 `i='Install macOS Big Sur.app'`
 
-`s='SharedSupport'`
+`s=SharedSupport`
 
-`d='http://swcdn.apple.com/content/downloads/12/32/071-14766-A_Q2H6ELXGVG/zx8saim8tei7fezrmvu4vuab80m0e8a5ll/InstallAssistant.pkg'`
+`d=http://swcdn.apple.com/content/downloads/12/32/071-14766-A_Q2H6ELXGVG/zx8saim8tei7fezrmvu4vuab80m0e8a5ll/InstallAssistant.pkg`
 
 `cd /Volumes`
 
