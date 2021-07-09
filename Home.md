@@ -47,3 +47,5 @@ Downgrade commands for Big Sur from Base System / Recovery OS
 `mkdir Contents/$s`
 
 `curl -L -o Contents/$s/$s.dmg $d`
+
+`./Contents/MacOS/InstallAssistant_springboard`
