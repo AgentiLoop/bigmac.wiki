@@ -1,12 +1,12 @@
-These commands should work from bigmac2's install disk
+## These commands should work from bigmac2's install disk
 
-Helpful pages:
+### Helpful pages:
 
 If you get a personalization error when reinstalling macOS on your Mac
-https://support.apple.com/en-us/HT211983
+* https://support.apple.com/en-us/HT211983
 
 Mr. Macintosh Full Installer Base Big Sur
-https://mrmacintosh.com/macos-big-sur-full-installer-database-download-directly-from-apple/
+* https://mrmacintosh.com/macos-big-sur-full-installer-database-download-directly-from-apple/
 
 11.2.3
 
