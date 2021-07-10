@@ -1,5 +1,5 @@
-Remove app from Quarantine
-* `sudo xattr -dr com.apple.quarantine /Applications/bigmac2.app`
+Remove app from Quarantine \
+`sudo xattr -dr com.apple.quarantine /Applications/bigmac2.app`
 
 Startup to Startup Manager
 * `sudo nvram manufacturing-enter-picker=true`
