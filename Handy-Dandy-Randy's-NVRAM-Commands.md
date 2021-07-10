@@ -1,0 +1,1 @@
+`sudo nvram manufacturing-enter-picker=true`
