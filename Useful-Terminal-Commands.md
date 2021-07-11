@@ -12,3 +12,6 @@ Resign an app or package \
 
 create a build \
 `pkgbuild --component "bigmac2.app" --install-location "/Applications" bigmac2.pkg`
+
+convert dmg to read only
+`hdiutil convert -format UDZO in.dmg -o out.dmg`
