@@ -9,3 +9,6 @@ Disable Gatekeeper \
 
 Resign an app or package \
 `codesign --force --deep --sign - /Applications/bigmac2.app`
+
+create a build \
+`pkgbuild --component "bigmac2.app" --install-location "/Applications" bigmac2.pkg`
