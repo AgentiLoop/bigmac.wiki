@@ -8,4 +8,8 @@
 * from SSD, C Key booting of BigMac2 install recovery disk is possible. This only seems to work on a Mac Pro 3,1 using an OWC Accelsior S PCIe card.
 
 <a id="raw-url" href="https://starplayrx.com/bigmac2/videos/flashed/install_bigsur_11_2_3_pt1.mov">install_bigsur_11_2_3_pt1.mov</a>
+<a id="raw-url" href="https://starplayrx.com/bigmac2/videos/flashed/install_bigsur_11_2_3_pt2.mov">install_bigsur_11_2_3_pt2.mov</a>
+<a id="raw-url" href="https://starplayrx.com/bigmac2/videos/flashed/install_bigsur_11_2_3_pt3.mov">install_bigsur_11_2_3_pt3.mov</a>
+<a id="raw-url" href="https://starplayrx.com/bigmac2/videos/flashed/install_bigsur_11_2_3_pt4.mov">install_bigsur_11_2_3_pt4.mov</a>
+<a id="raw-url" href="https://starplayrx.com/bigmac2/videos/flashed/install_bigsur_11_2_3_pt5.mov">install_bigsur_11_2_3_pt5.mov</a>
 
