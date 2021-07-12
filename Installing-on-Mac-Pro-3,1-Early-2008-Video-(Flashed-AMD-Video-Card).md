@@ -3,7 +3,7 @@
   * <a id="raw-url" href="https://starplayrx.com/bigmac2/videos/flashed/install_bigsur_11_2_3_pt2.mov">install_bigsur_11_2_3_pt2.mov</a>
   * <a id="raw-url" href="https://starplayrx.com/bigmac2/videos/flashed/install_bigsur_11_2_3_pt3.mov">install_bigsur_11_2_3_pt3.mov</a>
   * <a id="raw-url" href="https://starplayrx.com/bigmac2/videos/flashed/install_bigsur_11_2_3_pt4.mov">install_bigsur_11_2_3_pt4.mov</a>
-  * <a id="raw-url" href="https://starplayrx.com/bigmac2/videos/flashed/install_bigsur_11_2_3_pt5.mov">install_bigsur_11_2_3_pt5.mov</a>
+  * <a id="raw-url" href="https://starplayrx.com/bigmac2/videos/flashed/install_bigsur_11_2_3_pt5.mov">install_bigsur_11_2_3_pt5.mov (no sound)</a>
 
 ## Equipment used:
 * Mac Pro 3,1 Early 2008
