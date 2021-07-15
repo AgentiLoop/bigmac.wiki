@@ -15,3 +15,7 @@ create a build \
 
 convert dmg to read only \
 `hdiutil convert -format UDZO in.dmg -o out.dmg`
+
+cpu stuff
+`sysctl -n hw.packages`
+`sysctl -n machdep.cpu.brand_string`
