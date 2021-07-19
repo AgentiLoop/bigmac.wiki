@@ -7,7 +7,7 @@
 * Then a driver can go, and so can the next one. 
 * And all four drivers have now cleared of the four way stop.
 * This might be an over simplification of a race condition as the macOS boot process from BigSur and beyond is pretty complex.
-* You'd think these conditions would not exist with Sealed disks, KCs, snapshots, but they do especially with Unsupported Macs.
+* You'd think these conditions would not exist with Sealed disks, KCs, snapshots, but they do especially with Unsupported Macs with both macOS Big Sur and Monterey.
 
 ### On unsupported Intel Macs, both macOS Big Sur and Monterey have race conditions embedded within the boot process. This makes it very challenging to install and boot macOS on unsupported Mac hardware. 
 
