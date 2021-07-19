@@ -1,3 +1,14 @@
+### My view of a race condition
+* Four race cars enter a 4 way stop all at the same exact time.
+* To proceed each driver must let the person on the right go.
+* If a car is to the to the driver's left, the driver cannot go.
+* This creates race condition. No drivers can go. A complete traffic jam also known as a deadlock.
+* To get around this issue, we need slow down at least one of the drivers, so all 4 cars do not enter the 4 way stop at the same time.
+* Then a driver can go, and so can the next one. 
+* And all four drivers have now cleared of the four way stop.
+* This might be an over simplification of a race condition as the macOS boot process from BigSur and beyond is pretty complex.
+* You'd think these conditions would not exist with Sealed disks, KCs, snapshots, but they do especially with Unsupported Macs.
+
 ### On unsupported Intel Macs, both macOS Big Sur and Monterey have race conditions embedded within the boot process. This makes it very challenging to install and boot macOS on unsupported Mac hardware. 
 
 * Many people think macOS Big Sur 11.2.3 and lower does not have a race condition in its boot process. This is not true. It just happens much less frequently than 11.3 and higher. 
