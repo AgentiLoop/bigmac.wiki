@@ -16,6 +16,9 @@ create a build \
 convert dmg to read only \
 `hdiutil convert -format UDZO in.dmg -o out.dmg`
 
+create dmg from folder \
+`hdiutil create -volname volumeName -srcfolder /path/to/folder -ov -format UDZO name.dmg`
+
 cpu stuff \
 `sysctl -n hw.packages` \
 `sysctl -n machdep.cpu.brand_string`
