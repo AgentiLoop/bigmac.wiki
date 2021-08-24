@@ -18,6 +18,7 @@ convert dmg to read only \
 
 my favorite bootable backup command of all time \
 `cd /Volumes` \
+`ls -a` \
 `sudo asr -s / -t Untitled -er -nov -nop`
 
 create dmg from folder \
