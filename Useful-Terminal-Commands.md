@@ -17,7 +17,7 @@ convert dmg to read only \
 `hdiutil convert -format UDZO in.dmg -o out.dmg`
 
 my favorite bootable backup command of all time \
-`cd /Volumes/Untitled`
+`cd /Volumes/Untitled` \
 `sudo asr -s / -t Untitled -er -nov -nop`
 
 create dmg from folder \
